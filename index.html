@@ -22,6 +22,10 @@ section[id],#painel{scroll-margin-top:90px}
 .sample b{display:block;color:var(--text)}
 @media(max-width:800px){.feature{grid-template-columns:1fr;padding:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+.feature h4{margin:0 0 8px;color:var(--accent2)}
+.plans{grid-column:1/-1;border-top:1px solid var(--line);padding-top:20px}
+.plans ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px 26px;list-style:none;padding:0;margin:0;color:var(--muted);font-size:.95rem}
+.plans strong{color:var(--text)}
 </style>
 </head>
 <body>
@@ -36,7 +40,8 @@ section[id],#painel{scroll-margin-top:90px}
 <article class="card reveal feature" id="painel">
 <div><div class="eyebrow">Projeto pessoal · Em desenvolvimento</div>
 <h3>Painel de Candidaturas</h3>
-<p>Estou desenvolvendo este painel para automatizar o acompanhamento das minhas candidaturas e destacar os processos seletivos que precisam da minha atenção. Posso filtrar por etapa, pesquisar por empresa, vaga ou plataforma e consultar a próxima ação.</p>
+<p>Estou desenvolvendo este painel para automatizar o acompanhamento de candidaturas em diferentes plataformas de emprego do mercado brasileiro.</p>
+<h4>O que já funciona</h4><p>Posso filtrar por etapa, pesquisar por empresa, vaga ou plataforma e consultar a próxima ação.</p>
 <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
 <p class="study">Na nova versão, a interface em React e TypeScript já consulta uma API em Python com FastAPI para verificar se o serviço está disponível.</p></div>
 <div class="sample"><strong>Demonstração com dados fictícios</strong>
@@ -46,6 +51,14 @@ section[id],#painel{scroll-margin-top:90px}
 <li data-stage="Fazer agora"><b>Estágio em desenvolvimento</b>Enviar portfólio</li>
 <li data-stage="Em processo"><b>Desenvolvedor front-end júnior</b>Preparar apresentação para a entrevista</li>
 <li data-stage="Fazer agora"><b>Estágio em dados</b>Concluir teste de lógica</li>
+</ul></div>
+<div class="plans">
+<h4>Funcionalidades planejadas</h4>
+<ul>
+<li><strong>Gmail e inteligência artificial</strong> — Usar a IA para interpretar e-mails de recrutadores com acesso somente para leitura.</li>
+<li><strong>Atualização automática</strong> — Reunir candidaturas da Gupy, do LinkedIn e do CIEE e atualizar a etapa de cada uma conforme as respostas recebidas.</li>
+<li><strong>Alertas</strong> — Avisar sobre entrevistas, testes pendentes e prazos próximos.</li>
+<li><strong>Indicadores</strong> — Mostrar a taxa de retorno, a taxa de aprovação e o tempo médio de resposta das empresas.</li>
 </ul></div></article>
 <h3>Exercícios e trabalhos acadêmicos</h3><div class="grid">
 <article class="card reveal"><div class="project-icon">🧮</div><h3>Calculadora de IMC</h3><p>Exercício de lógica para receber dados, calcular o índice de massa corporal e interpretar o resultado com condicionais.</p><span class="tag">Lógica</span><span class="tag">Variáveis</span><span class="tag">Condicionais</span></article>
